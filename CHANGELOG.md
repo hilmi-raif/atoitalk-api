@@ -1,20 +1,20 @@
 # Changelog
 
-## [0.1.6](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.5...atoitalk-api-v0.1.6) (2026-11-14)
+## [0.1.6](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.5...v0.1.6) (2026-11-14)
 
 
 ### Bug Fixes
 
 * **storage:** correct s3 presigned checksums and normalize project references ([2a19b85](https://github.com/hilmi-raif/atoitalk-api/commit/2a19b857a5bb934790c71b1bd63e7c298de0136f))
 
-## [0.1.5](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.4...atoitalk-api-v0.1.5) (2026-11-12)
+## [0.1.5](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.4...v0.1.5) (2026-11-12)
 
 
 ### Bug Fixes
 
 * **captcha:** align token requirements with captcha configuration ([6ef0475](https://github.com/hilmi-raif/atoitalk-api/commit/6ef0475032c5da4c0d44ae71b197bb69e546a3db))
 
-## [0.1.4](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.3...atoitalk-api-v0.1.4) (2026-10-18)
+## [0.1.4](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.3...v0.1.4) (2026-10-18)
 
 
 ### Features
@@ -22,7 +22,7 @@
 * **notifications:** add FCM push delivery and notification preferences ([c50791b](https://github.com/hilmi-raif/atoitalk-api/commit/c50791bc2616328950e8a1e103e179e091f73475))
 * **observability:** unify structured logging and async trace correlation ([3abad6c](https://github.com/hilmi-raif/atoitalk-api/commit/3abad6ccdf6a8c469682c6a3de31bb2ab0e96a10))
 
-## [0.1.3](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.2...atoitalk-api-v0.1.3) (2026-10-17)
+## [0.1.3](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.2...v0.1.3) (2026-10-17)
 
 
 ### Features
@@ -36,14 +36,14 @@
 * **messaging:** consolidate realtime delivery ([2b24f54](https://github.com/hilmi-raif/atoitalk-api/commit/2b24f544975c922055b063cd98926c4a02a04ac3))
 * **messaging:** harden outbox and realtime delivery ([124fa48](https://github.com/hilmi-raif/atoitalk-api/commit/124fa4892dab5a03f987813fa7027e488b4ab125))
 
-## [0.1.2](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.1...atoitalk-api-v0.1.2) (2026-09-21)
+## [0.1.2](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.1...v0.1.2) (2026-09-21)
 
 
 ### Features
 
 * **perf:** add observability, load testing, and query optimizations ([fd3151f](https://github.com/hilmi-raif/atoitalk-api/commit/fd3151f48733b2887b1aa2c5aa20b14b37369fbe))
 
-## [0.1.1](https://github.com/hilmi-raif/atoitalk-api/compare/atoitalk-api-v0.1.0...atoitalk-api-v0.1.1) (2026-08-24)
+## 0.1.1 (2026-08-24)
 
 
 ### Features

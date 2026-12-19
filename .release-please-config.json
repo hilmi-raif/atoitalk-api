@@ -5,8 +5,7 @@
   "packages": {
     ".": {
       "release-type": "go",
-      "changelog-path": "CHANGELOG.md",
-      "component": "atoitalk-api"
+      "changelog-path": "CHANGELOG.md"
     }
   }
 }
