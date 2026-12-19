@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.6...v0.1.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update Go and dependencies for security fixes ([5684446](https://github.com/hilmi-raif/atoitalk-api/commit/5684446a7dacb293df2303af45e6e9278308af68))
+
 ## [0.1.6](https://github.com/hilmi-raif/atoitalk-api/compare/v0.1.5...v0.1.6) (2026-11-14)
 
 
