@@ -154,12 +154,21 @@ func TestExpiredTemporaryBanDoesNotSuppressPush(t *testing.T) {
 func TestWorkerRunDrainsQueueAndStops(t *testing.T) {
 	c, msg, _, r := pushFixture(t)
 	enqueue(t, c, msg, uuid.New())
-	ctx, cancel := context.WithTimeout(context.Background(), 80*time.Millisecond)
+	ctx, cancel := context.WithCancel(context.Background())
 	defer cancel()
 	sender := mocks.NewMockFCMSender(t)
 	sender.On("Send", mock.Anything, "token", mock.Anything).Return(nil).Once()
 	w := Worker{Store: &Store{Client: c, Dialect: dialect.SQLite}, Sender: sender, Redis: r}
-	require.NoError(t, w.Run(ctx))
+	done := make(chan error, 1)
+	go func() { done <- w.Run(ctx) }()
+
+	require.Eventually(t, func() bool {
+		row, err := c.PushDelivery.Query().Only(context.Background())
+		return err == nil && row.Outcome == "sent"
+	}, 5*time.Second, 25*time.Millisecond, "worker never drained the queue")
+
+	cancel()
+	require.NoError(t, <-done)
 	sender.AssertNumberOfCalls(t, "Send", 1)
 	require.Equal(t, "sent", c.PushDelivery.Query().OnlyX(context.Background()).Outcome)
 }
